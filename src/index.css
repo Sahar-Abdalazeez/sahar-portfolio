@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+
+:root {
+  /* Colors - Premium Dark Theme */
+  --bg-primary: #030305;
+  /* Very dark, almost black */
+  --bg-secondary: #0a0a0c;
+  --text-primary: #ededed;
+  --text-secondary: #a1a1aa;
+
+  /* Accents */
+  --accent-primary: #8b5cf6;
+  /* Violet */
+  --accent-secondary: #ec4899;
+  /* Pink */
+  --accent-glow: rgba(139, 92, 246, 0.4);
+
+  /* Borders */
+  --border-color: rgba(255, 255, 255, 0.08);
+
+  /* Spacing */
+  --spacing-xs: 0.5rem;
+  --spacing-sm: 1rem;
+  --spacing-md: 2rem;
+  --spacing-lg: 4rem;
+  --spacing-xl: 8rem;
+
+  /* Typography */
+  --font-heading: 'Outfit', sans-serif;
+  --font-body: 'Inter', sans-serif;
+
+  /* Animation */
+  --transition-fast: 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+
+  /* Default Dark Mode Values */
+  --text-gradient-start: #ffffff;
+  --hover-overlay: rgba(255, 255, 255, 0.05);
+  --shadow-color: rgba(0, 0, 0, 0.5);
+}
+
+[data-theme='light'] {
+  --bg-primary: #f2f2f7;
+  /* Slightly darker cool gray/white for better contrast */
+  --bg-secondary: #ffffff;
+  --text-primary: #1a1a1a;
+  /* Almost black for max contrast */
+  --text-secondary: #4a4a4a;
+  /* Darker gray for visibility */
+  --border-color: rgba(0, 0, 0, 0.1);
+  --accent-primary: #7c3aed;
+  --accent-glow: rgba(124, 58, 237, 0.15);
+
+  /* Light Mode Specifics */
+  --text-gradient-start: #7c3aed;
+  /* Violet gradient start instead of white */
+  --hover-overlay: rgba(0, 0, 0, 0.05);
+  /* Dark overlay for light mode hovers */
+  --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+/* Reset & Base */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  font-weight: 700;
+  line-height: 1.1;
+  color: var(--text-primary);
+}
+
+p {
+  color: var(--text-secondary);
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+  background: none;
+  font-family: inherit;
+}
